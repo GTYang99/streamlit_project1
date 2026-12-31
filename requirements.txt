@@ -202,7 +202,7 @@ pandas==2.3.1
     # via
     #   -r requirements.in
     #   streamlit
-pillow>= 11.0.0, < 13.0.1
+pillow==12.3.0
     # via
     #   -r requirements.in
     #   streamlit
@@ -220,7 +220,7 @@ protobuf==6.33.5
     #   grpcio-status
     #   proto-plus
     #   streamlit
-pyarrow==23.0.1
+pyarrow==26.0.1
     # via
     #   -r requirements.in
     #   streamlit
